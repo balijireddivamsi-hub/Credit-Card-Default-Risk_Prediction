@@ -1,0 +1,11 @@
+myenv/
+.venv/
+__pycache__/
+.pytest_cache/
+.git/
+.ipynb_checkpoints/
+.vscode/
+*.pyc
+.env
+data/
+notebooks/
